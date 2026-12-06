@@ -1,4 +1,6 @@
 n = int(input("Enter a whole number: "))
 
-for i in range(n, 0, -1):
-    print(i)
+while n > 0:
+    digit = n % 10
+    n = n // 10
+    print(digit, end="")
